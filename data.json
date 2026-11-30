@@ -1,122 +1,1234 @@
 {
   "themes": [
-    {"modes":["simple","quick","motifs","characters","strange"],"text":"Un petit jardin secret suspendu dans les airs"},
-    {"modes":["simple","quick","motifs","characters","strange"],"text":"Une collection d'objets trouvés sur une plage"},
-    {"modes":["simple","quick","motifs","characters","strange"],"text":"Une maison qui semble avoir une personnalité"},
-    {"modes":["simple","quick","motifs","characters","strange"],"text":"Un paysage au moment où le soleil se couche"},
-    {"modes":["simple","quick","motifs","characters","strange"],"text":"Un bouquet composé de fleurs imaginaires"},
-    {"modes":["simple","quick","motifs","characters","strange"],"text":"Un petit objet du quotidien transformé en trésor"},
-    {"modes":["simple","quick","motifs","characters","strange"],"text":"Une fenêtre ouverte sur un endroit inconnu"},
-    {"modes":["simple","quick","motifs","characters","strange"],"text":"Un animal qui se repose dans un endroit inattendu"},
-    {"modes":["simple","quick","motifs","characters","strange"],"text":"Un marché dans une ville imaginaire"},
-    {"modes":["simple","quick","motifs","characters","strange"],"text":"Une tasse, un bol ou un récipient aux formes originales"},
-    {"modes":["simple","quick","motifs","characters","strange"],"text":"Une scène de pluie vue de l'intérieur"},
-    {"modes":["simple","quick","motifs","characters","strange"],"text":"Un coin de forêt où quelque chose brille"},
-    {"modes":["simple","quick","motifs","characters","strange"],"text":"Un vieux kiosque à journaux réinventé"},
-    {"modes":["simple","quick","motifs","characters","strange"],"text":"Une composition inspirée par les formes des nuages"},
-    {"modes":["simple","quick","motifs","characters","strange"],"text":"Un escalier qui mène vers une destination mystérieuse"},
-    {"modes":["simple","quick","motifs","characters","strange"],"text":"Steampunk : une machine à inventer le temps qu'il fait"},
-    {"modes":["simple","quick","motifs","characters","strange"],"text":"Mer & coquillages : un petit musée des curiosités marines"},
-    {"modes":["simple","quick","motifs","characters","strange"],"text":"Espace : une planète avec une seule ville"},
-    {"modes":["simple","quick","motifs","characters","strange"],"text":"Cristaux : une grotte aux formations fantastiques"},
-    {"modes":["simple","quick","motifs","characters","strange"],"text":"Un cabinet de curiosités rempli de choses minuscules"},
-    {"modes":["simple","quick"],"text":"Une petite scène de pique-nique avec trois objets"},
-    {"modes":["simple","quick"],"text":"Une paire de chaussures qui raconte une histoire"},
-    {"modes":["simple","quick"],"text":"Une silhouette de bâtiment reconnaissable"},
-    {"modes":["simple","quick"],"text":"Une plante en pot avec une forme inhabituelle"},
-    {"modes":["motifs"],"text":"Un motif répétitif inspiré des vitraux"},
-    {"modes":["motifs"],"text":"Un pattern de petites créatures marines"},
-    {"modes":["motifs"],"text":"Un motif de feuilles et de tiges entrelacées"},
-    {"modes":["motifs"],"text":"Des formes géométriques qui se transforment progressivement"},
-    {"modes":["motifs"],"text":"Un motif textile inspiré de l'univers steampunk"},
-    {"modes":["motifs"],"text":"Une répétition de cristaux, chacun légèrement différent"},
-    {"modes":["motifs"],"text":"Un motif inspiré des cartes stellaires"},
-    {"modes":["motifs"],"text":"Des coquillages stylisés organisés en frise"},
-    {"modes":["characters"],"text":"Un personnage dont les vêtements évoquent la météo"},
-    {"modes":["characters"],"text":"Un explorateur qui collectionne les sons"},
-    {"modes":["characters"],"text":"Un gardien de phare sur une planète lointaine"},
-    {"modes":["characters"],"text":"Une inventrice avec un accessoire disproportionné"},
-    {"modes":["characters"],"text":"Un personnage inspiré d'un coquillage"},
-    {"modes":["characters"],"text":"Un petit esprit qui habite les cristaux"},
-    {"modes":["characters"],"text":"Un mécanicien steampunk avec son compagnon robot"},
-    {"modes":["characters"],"text":"Un personnage qui n'a jamais vu la nuit"},
-    {"modes":["strange"],"text":"Une bibliothèque dont les livres poussent sur des branches"},
-    {"modes":["strange"],"text":"Un poisson qui porte une ville sur son dos"},
-    {"modes":["strange"],"text":"Un portrait où les ombres ont leur propre vie"},
-    {"modes":["strange"],"text":"Une horloge qui mesure les souvenirs"},
-    {"modes":["strange"],"text":"Une pluie de petits objets improbables"},
-    {"modes":["strange"],"text":"Un cristal qui semble contenir un paysage vivant"},
-    {"modes":["strange"],"text":"Un salon où la gravité fonctionne à l'envers"},
-    {"modes":["strange"],"text":"Une créature faite de morceaux d'architecture"},
-    {"modes":["strange"],"text":"Une planète qui ressemble à une immense fleur"},
-    {"modes":["strange"],"text":"Un coquillage qui abrite un univers miniature"}
+    {
+      "modes": [
+        "simple"
+      ],
+      "text": "Une petite serre remplie de plantes aux silhouettes différentes"
+    },
+    {
+      "modes": [
+        "simple"
+      ],
+      "text": "Une fenêtre ouverte sur un jardin après la pluie"
+    },
+    {
+      "modes": [
+        "simple"
+      ],
+      "text": "Un bureau où chaque objet raconte une histoire"
+    },
+    {
+      "modes": [
+        "simple"
+      ],
+      "text": "Une maison miniature posée au milieu d'un champ"
+    },
+    {
+      "modes": [
+        "simple"
+      ],
+      "text": "Un bouquet de fleurs imaginaires dans un vase ancien"
+    },
+    {
+      "modes": [
+        "simple"
+      ],
+      "text": "Une plage calme avec trois objets abandonnés par la mer"
+    },
+    {
+      "modes": [
+        "simple"
+      ],
+      "text": "Un escalier étroit qui disparaît dans la brume"
+    },
+    {
+      "modes": [
+        "simple"
+      ],
+      "text": "Une collection de tasses aux formes irrégulières"
+    },
+    {
+      "modes": [
+        "simple"
+      ],
+      "text": "Un kiosque à musique dans un parc désert"
+    },
+    {
+      "modes": [
+        "simple"
+      ],
+      "text": "Une barque attachée à un ponton au lever du jour"
+    },
+    {
+      "modes": [
+        "simple"
+      ],
+      "text": "Une chambre avec un ciel étoilé visible au plafond"
+    },
+    {
+      "modes": [
+        "simple"
+      ],
+      "text": "Un marché de nuit composé de petites échoppes"
+    },
+    {
+      "modes": [
+        "simple"
+      ],
+      "text": "Un phare posé sur une falaise rocheuse"
+    },
+    {
+      "modes": [
+        "simple"
+      ],
+      "text": "Un jardin suspendu entre deux immeubles"
+    },
+    {
+      "modes": [
+        "simple"
+      ],
+      "text": "Une nature morte composée d'un fruit, d'un verre et d'un tissu"
+    },
+    {
+      "modes": [
+        "simple"
+      ],
+      "text": "Un petit atelier d'horloger rempli d'outils"
+    },
+    {
+      "modes": [
+        "simple"
+      ],
+      "text": "Une île minuscule entourée d'une mer calme"
+    },
+    {
+      "modes": [
+        "simple"
+      ],
+      "text": "Une vieille boîte à bijoux entrouverte"
+    },
+    {
+      "modes": [
+        "simple"
+      ],
+      "text": "Un coin de bibliothèque éclairé par une lampe"
+    },
+    {
+      "modes": [
+        "simple"
+      ],
+      "text": "Une composition de coquillages, galets et algues séchées"
+    },
+    {
+      "modes": [
+        "quick"
+      ],
+      "text": "Un fruit imaginaire composé de trois formes simples"
+    },
+    {
+      "modes": [
+        "quick"
+      ],
+      "text": "Une tasse étrange dessinée en quelques aplats"
+    },
+    {
+      "modes": [
+        "quick"
+      ],
+      "text": "Un mini paysage avec une seule montagne et un soleil"
+    },
+    {
+      "modes": [
+        "quick"
+      ],
+      "text": "Un insecte stylisé en cinq formes maximum"
+    },
+    {
+      "modes": [
+        "quick"
+      ],
+      "text": "Une petite maison vue de face avec une fenêtre singulière"
+    },
+    {
+      "modes": [
+        "quick"
+      ],
+      "text": "Un coquillage inventé en quelques lignes"
+    },
+    {
+      "modes": [
+        "quick"
+      ],
+      "text": "Une plante en pot avec trois feuilles exagérées"
+    },
+    {
+      "modes": [
+        "quick"
+      ],
+      "text": "Un nuage qui laisse tomber des étoiles"
+    },
+    {
+      "modes": [
+        "quick"
+      ],
+      "text": "Une planète minuscule avec un anneau irrégulier"
+    },
+    {
+      "modes": [
+        "quick"
+      ],
+      "text": "Une paire de chaussures aux lacets extravagants"
+    },
+    {
+      "modes": [
+        "quick"
+      ],
+      "text": "Un poisson réduit à des formes géométriques"
+    },
+    {
+      "modes": [
+        "quick"
+      ],
+      "text": "Une clé ancienne avec une tête fantaisie"
+    },
+    {
+      "modes": [
+        "quick"
+      ],
+      "text": "Un champignon isolé avec un chapeau inhabituel"
+    },
+    {
+      "modes": [
+        "quick"
+      ],
+      "text": "Une petite créature roulée en boule"
+    },
+    {
+      "modes": [
+        "quick"
+      ],
+      "text": "Un vase asymétrique avec une seule fleur"
+    },
+    {
+      "modes": [
+        "motifs"
+      ],
+      "text": "Un pattern de coquilles Saint-Jacques alternant tailles et orientations"
+    },
+    {
+      "modes": [
+        "motifs"
+      ],
+      "text": "Des lignes ondulées qui s'entrecroisent en créant des cellules"
+    },
+    {
+      "modes": [
+        "motifs"
+      ],
+      "text": "Une répétition de petits yeux stylisés et de demi-cercles"
+    },
+    {
+      "modes": [
+        "motifs"
+      ],
+      "text": "Un motif géométrique inspiré des vitraux Art nouveau"
+    },
+    {
+      "modes": [
+        "motifs"
+      ],
+      "text": "Des étoiles à huit branches reliées par de fines arabesques"
+    },
+    {
+      "modes": [
+        "motifs"
+      ],
+      "text": "Une trame de vagues, gouttes et bulles marines"
+    },
+    {
+      "modes": [
+        "motifs"
+      ],
+      "text": "Un motif de feuilles lancéolées imbriquées en quinconce"
+    },
+    {
+      "modes": [
+        "motifs"
+      ],
+      "text": "Des damiers déformés qui semblent onduler"
+    },
+    {
+      "modes": [
+        "motifs"
+      ],
+      "text": "Une répétition de cristaux facettés, du plus petit au plus grand"
+    },
+    {
+      "modes": [
+        "motifs"
+      ],
+      "text": "Des spirales qui s'emboîtent sans se toucher"
+    },
+    {
+      "modes": [
+        "motifs"
+      ],
+      "text": "Un motif de portes et fenêtres miniatures répétées"
+    },
+    {
+      "modes": [
+        "motifs"
+      ],
+      "text": "Une composition de points qui forme des dégradés de densité"
+    },
+    {
+      "modes": [
+        "motifs"
+      ],
+      "text": "Des écailles irrégulières inspirées des poissons abyssaux"
+    },
+    {
+      "modes": [
+        "motifs"
+      ],
+      "text": "Un réseau de cercles concentriques interrompus par des lignes"
+    },
+    {
+      "modes": [
+        "motifs"
+      ],
+      "text": "Des fleurs stylisées à six pétales en répétition"
+    },
+    {
+      "modes": [
+        "motifs"
+      ],
+      "text": "Un motif de chaînes, engrenages et petits rivets steampunk"
+    },
+    {
+      "modes": [
+        "motifs"
+      ],
+      "text": "Des arches répétées avec des variations de hauteur"
+    },
+    {
+      "modes": [
+        "motifs"
+      ],
+      "text": "Une mosaïque de formes organiques inspirées des nuages"
+    },
+    {
+      "modes": [
+        "motifs"
+      ],
+      "text": "Des rayures qui changent progressivement de direction"
+    },
+    {
+      "modes": [
+        "motifs"
+      ],
+      "text": "Un motif de lunes, comètes et petites étoiles"
+    },
+    {
+      "modes": [
+        "characters"
+      ],
+      "text": "Un mécanicien steampunk accompagné d'un corbeau mécanique"
+    },
+    {
+      "modes": [
+        "characters"
+      ],
+      "text": "Une plongeuse des abysses portant un casque en verre et laiton"
+    },
+    {
+      "modes": [
+        "characters"
+      ],
+      "text": "Un astronome itinérant avec une cape constellée"
+    },
+    {
+      "modes": [
+        "characters"
+      ],
+      "text": "Un gardien de serre dont les cheveux sont faits de lianes"
+    },
+    {
+      "modes": [
+        "characters"
+      ],
+      "text": "Une créature cristalline qui collectionne les sons"
+    },
+    {
+      "modes": [
+        "characters"
+      ],
+      "text": "Une marchande de coquillages qui connaît les marées futures"
+    },
+    {
+      "modes": [
+        "characters"
+      ],
+      "text": "Un petit robot jardinier couvert de mousse"
+    },
+    {
+      "modes": [
+        "characters"
+      ],
+      "text": "Un personnage dont les vêtements évoquent les méduses"
+    },
+    {
+      "modes": [
+        "characters"
+      ],
+      "text": "Une exploratrice qui transporte une minuscule planète en bocal"
+    },
+    {
+      "modes": [
+        "characters"
+      ],
+      "text": "Un facteur qui distribue des lettres aux fantômes"
+    },
+    {
+      "modes": [
+        "characters"
+      ],
+      "text": "Un personnage inspiré d'un papillon de nuit et de ses motifs"
+    },
+    {
+      "modes": [
+        "characters"
+      ],
+      "text": "Un horloger dont les accessoires sont démesurément grands"
+    },
+    {
+      "modes": [
+        "characters"
+      ],
+      "text": "Une sirène des eaux glacées avec une couronne de givre"
+    },
+    {
+      "modes": [
+        "characters"
+      ],
+      "text": "Un gardien de phare accompagné d'un animal imaginaire"
+    },
+    {
+      "modes": [
+        "characters"
+      ],
+      "text": "Un personnage dont le visage est caché par un bouquet"
+    },
+    {
+      "modes": [
+        "characters"
+      ],
+      "text": "Une voyageuse qui porte sa maison sur son dos"
+    },
+    {
+      "modes": [
+        "characters"
+      ],
+      "text": "Un esprit de forêt vêtu d'écorce et de fleurs séchées"
+    },
+    {
+      "modes": [
+        "characters"
+      ],
+      "text": "Un personnage composé de formes géométriques souples"
+    },
+    {
+      "modes": [
+        "characters"
+      ],
+      "text": "Un pilote de dirigeable avec une combinaison rétro-futuriste"
+    },
+    {
+      "modes": [
+        "characters"
+      ],
+      "text": "Une créature nocturne qui s'éclaire grâce à ses propres taches"
+    },
+    {
+      "modes": [
+        "strange"
+      ],
+      "text": "Une salle d'attente où les ombres arrivent avant les visiteurs"
+    },
+    {
+      "modes": [
+        "strange"
+      ],
+      "text": "Un escalier qui descend dans le ciel au lieu de monter"
+    },
+    {
+      "modes": [
+        "strange"
+      ],
+      "text": "Une méduse géante flotte au-dessus d'une ville miniature"
+    },
+    {
+      "modes": [
+        "strange"
+      ],
+      "text": "Un bouquet de fleurs pousse à l'intérieur d'une horloge arrêtée"
+    },
+    {
+      "modes": [
+        "strange"
+      ],
+      "text": "Une porte minuscule projette l'ombre d'un palais immense"
+    },
+    {
+      "modes": [
+        "strange"
+      ],
+      "text": "Un poisson nage dans une tasse posée sur la lune"
+    },
+    {
+      "modes": [
+        "strange"
+      ],
+      "text": "Une maison dont les fenêtres regardent toutes dans des directions différentes"
+    },
+    {
+      "modes": [
+        "strange"
+      ],
+      "text": "Un paysage composé de morceaux de souvenirs mal assemblés"
+    },
+    {
+      "modes": [
+        "strange"
+      ],
+      "text": "Une créature dont le corps est une petite pièce habitée"
+    },
+    {
+      "modes": [
+        "strange"
+      ],
+      "text": "Une pluie de clés tombe sur un champ de nuages"
+    },
+    {
+      "modes": [
+        "strange"
+      ],
+      "text": "Un cristal transparent contient une plage en plein hiver"
+    },
+    {
+      "modes": [
+        "strange"
+      ],
+      "text": "Un salon où les meubles semblent fondre vers le plafond"
+    },
+    {
+      "modes": [
+        "strange"
+      ],
+      "text": "Une île flotte dans un verre d'eau posé sur une table"
+    },
+    {
+      "modes": [
+        "strange"
+      ],
+      "text": "Un visage dont les traits sont remplacés par des paysages"
+    },
+    {
+      "modes": [
+        "strange"
+      ],
+      "text": "Une forêt pousse à l'envers depuis le dessous d'un lac"
+    },
+    {
+      "modes": [
+        "strange"
+      ],
+      "text": "Un soleil minuscule est tenu en laisse par un escargot"
+    },
+    {
+      "modes": [
+        "strange"
+      ],
+      "text": "Une bibliothèque dont les livres ont des nageoires"
+    },
+    {
+      "modes": [
+        "strange"
+      ],
+      "text": "Un couloir se replie sur lui-même comme un ruban"
+    },
+    {
+      "modes": [
+        "strange"
+      ],
+      "text": "Une montagne est enveloppée dans un emballage cadeau"
+    },
+    {
+      "modes": [
+        "strange"
+      ],
+      "text": "Un coquillage laisse entendre le bruit d'une ville inconnue"
+    }
   ],
   "ambiences": [
-    "Nostalgique, avec une lumière de fin d'après-midi","Calme et contemplative, presque silencieuse","Mystérieuse, comme un lieu abandonné depuis longtemps","Énergique et colorée, avec un rythme visuel","Onirique, doux et légèrement irréel","Brumeuse, froide et feutrée","Chaleureuse, comme un souvenir d'été","Étrangement joyeuse, mais un peu inquiétante","Minimaliste, avec beaucoup d'espace vide","Dense et foisonnante, pleine de petits détails","Mélancolique, sous une pluie fine","Lumineuse, avec des ombres très nettes","Vintage, comme une illustration retrouvée","Cosmique, avec une sensation d'immensité","Intime, comme une scène observée en secret","Surréaliste, avec des proportions inattendues","Rude et texturée, presque tactile","Élégante, avec des formes fluides","Ludique, comme un décor de conte","Sombre, mais ponctuée de lueurs colorées","Pleine de mouvement, comme prise sur le vif","Paisible, au petit matin","Festive, avec une légère excentricité","Graphique, contrastée et stylisée","Organique, inspirée de la croissance et du vivant","Délicate, comme une miniature","Atmosphère de vieux film fantastique","Étrangement familière, mais impossible à situer","Saturée, presque électrique","Douce et cotonneuse, comme un rêve qui s'efface"
+    "Onirique et silencieuse, avec une lumière diffuse et des contours légèrement flous",
+    "Nostalgique, comme une photographie retrouvée dans un vieux tiroir, tons doux et grain léger",
+    "Étrangement paisible, avec une sensation de lieu familier mais impossible à situer",
+    "Brumeuse et feutrée, lumière froide, contrastes bas et textures veloutées",
+    "Cosmique et contemplative, points lumineux isolés dans une grande zone sombre",
+    "Chaleureuse comme une fin d'été, lumière dorée rasante et ombres longues",
+    "Électrique et décalée, couleurs franches, rythme visuel rapide et contrastes marqués",
+    "Ancienne et mystérieuse, patine, reflets métalliques et détails minutieux",
+    "Liquide et translucide, reflets irisés, surfaces nacrées et formes souples",
+    "Silencieuse après l'orage, surfaces mouillées, ciel pâle et reflets diffus",
+    "Théâtrale, éclairage latéral, ombres profondes et sujet mis en scène",
+    "Douce et cotonneuse, comme un rêve qui s'efface au réveil",
+    "Froide et minérale, lumière bleutée, surfaces cristallines et arêtes nettes",
+    "Organique et vivante, textures fibreuses, irrégularités et croissance spontanée",
+    "Étrangement joyeuse, couleurs pastel avec un détail légèrement inquiétant",
+    "Vintage et artisanale, papier jauni, encre, usure et petites imperfections",
+    "Aquatique, lumière filtrée par l'eau, mouvements lents et transparences",
+    "Minimaliste, beaucoup d'espace vide, quelques formes fortes et précises",
+    "Féerique mais pas enfantine, petites lueurs, matières délicates et profondeur",
+    "Surréaliste, proportions instables, perspective impossible et associations inattendues",
+    "Graphique et rythmée, aplats nets, répétitions et silhouettes très lisibles",
+    "Crépusculaire, dégradé du bleu profond au rose poussiéreux et halos doux",
+    "Luxuriante, accumulation de détails, feuillages superposés et ombres vertes",
+    "Monochrome et introspective, variations de valeurs et texture de fusain",
+    "Brillante comme une vitrine, reflets précis, verre, chrome et surfaces polies",
+    "Désertique et suspendue, chaleur diffuse, poussière et horizon presque vide",
+    "Intime, lumière d'une lampe, arrière-plan sombre et atmosphère de confidence",
+    "Étrange et flottante, objets en suspension et ombres qui ne correspondent pas",
+    "Marine et nacrée, écume, irisations et nuances de sable humide",
+    "Rétro-futuriste, lueurs d'instruments, métal patiné et vapeur légère"
   ],
   "palettes": [
-    {"name":"Brume pastel","colors":[{"hex":"#C6D9F2","name":"Bleu brume"},{"hex":"#E6CDE8","name":"Lavande rosée"},{"hex":"#F4E6C8","name":"Crème"}]},
-    {"name":"Jardin secret","colors":[{"hex":"#718A68","name":"Vert sauge"},{"hex":"#D6B77A","name":"Ocre doux"},{"hex":"#E7DCCB","name":"Lin"}]},
-    {"name":"Fond marin","colors":[{"hex":"#1F6170","name":"Bleu profond"},{"hex":"#77B7B0","name":"Turquoise"},{"hex":"#F0D8B5","name":"Sable"}]},
-    {"name":"Steampunk","colors":[{"hex":"#8C4B32","name":"Cuivre"},{"hex":"#C5A46D","name":"Laiton"},{"hex":"#283B3C","name":"Vert charbon"}]},
-    {"name":"Nébuleuse","colors":[{"hex":"#44366E","name":"Indigo"},{"hex":"#C58BBE","name":"Mauve"},{"hex":"#F0B6A8","name":"Corail pâle"}]},
-    {"name":"Cristalline","colors":[{"hex":"#B7D7E8","name":"Bleu glacier"},{"hex":"#C6B4E2","name":"Améthyste"},{"hex":"#E9E5F0","name":"Quartz"}]},
-    {"name":"Citrus","colors":[{"hex":"#E8B94F","name":"Jaune citron"},{"hex":"#E87950","name":"Orange corail"},{"hex":"#71966D","name":"Vert feuille"}]},
-    {"name":"Nuit au musée","colors":[{"hex":"#22283C","name":"Bleu nuit"},{"hex":"#A68C69","name":"Bronze"},{"hex":"#D7C8B2","name":"Papier ancien"}]},
-    {"name":"Bonbon","colors":[{"hex":"#F2A9BD","name":"Rose bonbon"},{"hex":"#A9C9EE","name":"Bleu doux"},{"hex":"#C9D99B","name":"Pistache"}]},
-    {"name":"Terre cuite","colors":[{"hex":"#B9654A","name":"Terre cuite"},{"hex":"#D8A77B","name":"Argile claire"},{"hex":"#53665A","name":"Vert profond"}]},
-    {"name":"Monochrome doux","colors":[{"hex":"#363636","name":"Charbon"},{"hex":"#888888","name":"Gris moyen"},{"hex":"#E5E1DA","name":"Gris clair"}]},
-    {"name":"Aurore","colors":[{"hex":"#6B80C5","name":"Bleu aurore"},{"hex":"#E6A6C7","name":"Rose"},{"hex":"#F2C98D","name":"Lueur dorée"}]},
-    {"name":"Forêt enchantée","colors":[{"hex":"#314D3E","name":"Vert forêt"},{"hex":"#8DAD8A","name":"Mousse"},{"hex":"#D9C5A1","name":"Bois clair"}]},
-    {"name":"Pêche et lilas","colors":[{"hex":"#F2B79E","name":"Pêche"},{"hex":"#C7B4DF","name":"Lilas"},{"hex":"#F3E4D5","name":"Ivoire"}]},
-    {"name":"Océan nocturne","colors":[{"hex":"#172D4A","name":"Bleu abyssal"},{"hex":"#438A98","name":"Bleu pétrole"},{"hex":"#B6D2CE","name":"Écume"}]},
-    {"name":"Rouge éditorial","colors":[{"hex":"#9E3038","name":"Rouge"},{"hex":"#E2C7A5","name":"Beige"},{"hex":"#222222","name":"Noir doux"}]},
-    {"name":"Fleurs séchées","colors":[{"hex":"#B17C83","name":"Rose fané"},{"hex":"#A6A083","name":"Olive"},{"hex":"#E3D2B9","name":"Papier"}]},
-    {"name":"Pop rétro","colors":[{"hex":"#E65C4F","name":"Rouge pop"},{"hex":"#E7C44A","name":"Jaune"},{"hex":"#4B7DAD","name":"Bleu"}]},
-    {"name":"Minéral","colors":[{"hex":"#7C858D","name":"Ardoise"},{"hex":"#B8A7A0","name":"Quartz rose"},{"hex":"#D6C9B6","name":"Calcaire"}]},
-    {"name":"Lagon","colors":[{"hex":"#56B6B0","name":"Lagon"},{"hex":"#F3D6A0","name":"Sable doré"},{"hex":"#F08D77","name":"Corail"}]},
-    {"name":"Encre et papier","colors":[{"hex":"#24334A","name":"Encre bleue"},{"hex":"#D6D0C2","name":"Papier"},{"hex":"#9A6E52","name":"Sepia"}]},
-    {"name":"Lavande givrée","colors":[{"hex":"#9C9BD0","name":"Lavande"},{"hex":"#C7D9E7","name":"Bleu pâle"},{"hex":"#F1E9F0","name":"Blanc rosé"}]},
-    {"name":"Automne","colors":[{"hex":"#A44A35","name":"Rouille"},{"hex":"#D5A34D","name":"Moutarde"},{"hex":"#586547","name":"Olive"}]},
-    {"name":"Futur doux","colors":[{"hex":"#8D9FE5","name":"Bleu digital"},{"hex":"#B9E0D3","name":"Menthe"},{"hex":"#E8C8F0","name":"Lilac"}]},
-    {"name":"Nacre","colors":[{"hex":"#E4D7D1","name":"Nacre"},{"hex":"#A8C6C4","name":"Vert opalin"},{"hex":"#C3B1D7","name":"Iris"}]},
-    {"name":"Café","colors":[{"hex":"#6D4A3A","name":"Café"},{"hex":"#C59A78","name":"Latte"},{"hex":"#E7D6BF","name":"Mousse"}]},
-    {"name":"Jungle","colors":[{"hex":"#234E3D","name":"Vert dense"},{"hex":"#7CBA75","name":"Liane"},{"hex":"#D7C05A","name":"Lime"}]},
-    {"name":"Mauve et cuivre","colors":[{"hex":"#766184","name":"Mauve"},{"hex":"#BD805D","name":"Cuivre"},{"hex":"#E3CDB7","name":"Poudre"}]},
-    {"name":"Pastel marin","colors":[{"hex":"#A6C9D7","name":"Bleu coquillage"},{"hex":"#E3B9B0","name":"Rose corail"},{"hex":"#F1E3CB","name":"Sable pâle"}]},
-    {"name":"Contraste étrange","colors":[{"hex":"#D9EF56","name":"Chartreuse"},{"hex":"#593F94","name":"Violet"},{"hex":"#E15B9A","name":"Rose"}]},
-    {"name":"Bleu et rouille","colors":[{"hex":"#527A9B","name":"Bleu acier"},{"hex":"#B96D49","name":"Rouille"},{"hex":"#D9C7A7","name":"Beige"}]}
+    {
+      "name": "Nacre lunaire",
+      "colors": [
+        {
+          "hex": "#D9E7E8",
+          "name": "Opale"
+        },
+        {
+          "hex": "#B8A7D5",
+          "name": "Iris"
+        },
+        {
+          "hex": "#F1D7C8",
+          "name": "Pêche pâle"
+        }
+      ]
+    },
+    {
+      "name": "Serre oubliée",
+      "colors": [
+        {
+          "hex": "#526B57",
+          "name": "Vert mousse"
+        },
+        {
+          "hex": "#A9B88A",
+          "name": "Sauge"
+        },
+        {
+          "hex": "#D9C6A2",
+          "name": "Lin"
+        }
+      ]
+    },
+    {
+      "name": "Abysses",
+      "colors": [
+        {
+          "hex": "#142F46",
+          "name": "Bleu abyssal"
+        },
+        {
+          "hex": "#287C83",
+          "name": "Pétrole"
+        },
+        {
+          "hex": "#E1BFA2",
+          "name": "Sable rosé"
+        }
+      ]
+    },
+    {
+      "name": "Cuivre ancien",
+      "colors": [
+        {
+          "hex": "#784B3A",
+          "name": "Cuivre sombre"
+        },
+        {
+          "hex": "#C18D58",
+          "name": "Laiton"
+        },
+        {
+          "hex": "#293B3D",
+          "name": "Vert oxydé"
+        }
+      ]
+    },
+    {
+      "name": "Rêve lilas",
+      "colors": [
+        {
+          "hex": "#A8A4D8",
+          "name": "Lavande"
+        },
+        {
+          "hex": "#D9B9D7",
+          "name": "Rose brume"
+        },
+        {
+          "hex": "#F0E7DF",
+          "name": "Ivoire"
+        }
+      ]
+    },
+    {
+      "name": "Nébuleuse",
+      "colors": [
+        {
+          "hex": "#34345F",
+          "name": "Indigo"
+        },
+        {
+          "hex": "#8B6EA9",
+          "name": "Mauve"
+        },
+        {
+          "hex": "#E58D91",
+          "name": "Corail"
+        }
+      ]
+    },
+    {
+      "name": "Verre dépoli",
+      "colors": [
+        {
+          "hex": "#B8D6DF",
+          "name": "Bleu givré"
+        },
+        {
+          "hex": "#D6D8E9",
+          "name": "Perle"
+        },
+        {
+          "hex": "#A8C6B9",
+          "name": "Menthe"
+        }
+      ]
+    },
+    {
+      "name": "Crépuscule",
+      "colors": [
+        {
+          "hex": "#343B68",
+          "name": "Bleu nuit"
+        },
+        {
+          "hex": "#B36F86",
+          "name": "Vieux rose"
+        },
+        {
+          "hex": "#E9B98A",
+          "name": "Ambre"
+        }
+      ]
+    },
+    {
+      "name": "Jardin étrange",
+      "colors": [
+        {
+          "hex": "#425B49",
+          "name": "Forêt"
+        },
+        {
+          "hex": "#A2A66C",
+          "name": "Olive"
+        },
+        {
+          "hex": "#D8A5A0",
+          "name": "Pétale"
+        }
+      ]
+    },
+    {
+      "name": "Cristal fumé",
+      "colors": [
+        {
+          "hex": "#626B7C",
+          "name": "Ardoise"
+        },
+        {
+          "hex": "#B6A6A1",
+          "name": "Quartz rose"
+        },
+        {
+          "hex": "#D9D0C5",
+          "name": "Calcite"
+        }
+      ]
+    },
+    {
+      "name": "Bonbon rétro",
+      "colors": [
+        {
+          "hex": "#E88EAA",
+          "name": "Framboise"
+        },
+        {
+          "hex": "#F0C96A",
+          "name": "Vanille"
+        },
+        {
+          "hex": "#7C9BC6",
+          "name": "Bleu jouet"
+        }
+      ]
+    },
+    {
+      "name": "Sable et corail",
+      "colors": [
+        {
+          "hex": "#D9B995",
+          "name": "Dune"
+        },
+        {
+          "hex": "#E58F79",
+          "name": "Corail"
+        },
+        {
+          "hex": "#527D82",
+          "name": "Lagune"
+        }
+      ]
+    },
+    {
+      "name": "Papier ancien",
+      "colors": [
+        {
+          "hex": "#3B3B43",
+          "name": "Encre"
+        },
+        {
+          "hex": "#B28C68",
+          "name": "Sépia"
+        },
+        {
+          "hex": "#E8DCC5",
+          "name": "Papier"
+        }
+      ]
+    },
+    {
+      "name": "Électricité douce",
+      "colors": [
+        {
+          "hex": "#656FE0",
+          "name": "Bleu électrique"
+        },
+        {
+          "hex": "#B4E0D4",
+          "name": "Menthe"
+        },
+        {
+          "hex": "#E7B9E6",
+          "name": "Orchidée"
+        }
+      ]
+    },
+    {
+      "name": "Forêt nocturne",
+      "colors": [
+        {
+          "hex": "#1D3835",
+          "name": "Pin sombre"
+        },
+        {
+          "hex": "#557B69",
+          "name": "Mousse"
+        },
+        {
+          "hex": "#D4B77F",
+          "name": "Lueur dorée"
+        }
+      ]
+    },
+    {
+      "name": "Poudre d'étoiles",
+      "colors": [
+        {
+          "hex": "#343B56",
+          "name": "Cosmos"
+        },
+        {
+          "hex": "#9BA7D8",
+          "name": "Poussière bleue"
+        },
+        {
+          "hex": "#E5D3E8",
+          "name": "Poudre rose"
+        }
+      ]
+    },
+    {
+      "name": "Fleur séchée",
+      "colors": [
+        {
+          "hex": "#B47F86",
+          "name": "Rose fané"
+        },
+        {
+          "hex": "#8C9272",
+          "name": "Olive doux"
+        },
+        {
+          "hex": "#E7D7BD",
+          "name": "Crème"
+        }
+      ]
+    },
+    {
+      "name": "Machine à rêves",
+      "colors": [
+        {
+          "hex": "#4E596B",
+          "name": "Acier"
+        },
+        {
+          "hex": "#B87852",
+          "name": "Rouille"
+        },
+        {
+          "hex": "#E3C58C",
+          "name": "Laiton clair"
+        }
+      ]
+    },
+    {
+      "name": "Glacier rose",
+      "colors": [
+        {
+          "hex": "#A8C9D8",
+          "name": "Glacier"
+        },
+        {
+          "hex": "#E5B8C2",
+          "name": "Rose froid"
+        },
+        {
+          "hex": "#F2E9E4",
+          "name": "Neige"
+        }
+      ]
+    },
+    {
+      "name": "Lagon secret",
+      "colors": [
+        {
+          "hex": "#3C8E91",
+          "name": "Turquoise"
+        },
+        {
+          "hex": "#B8D6C8",
+          "name": "Écume"
+        },
+        {
+          "hex": "#E9CBA4",
+          "name": "Coquille"
+        }
+      ]
+    },
+    {
+      "name": "Nuit mauve",
+      "colors": [
+        {
+          "hex": "#302A48",
+          "name": "Prune noire"
+        },
+        {
+          "hex": "#79658F",
+          "name": "Mauve"
+        },
+        {
+          "hex": "#C6A7B9",
+          "name": "Rose cendré"
+        }
+      ]
+    },
+    {
+      "name": "Terre lunaire",
+      "colors": [
+        {
+          "hex": "#817A70",
+          "name": "Gris lunaire"
+        },
+        {
+          "hex": "#B7A58C",
+          "name": "Grès"
+        },
+        {
+          "hex": "#D9D3C8",
+          "name": "Poussière"
+        }
+      ]
+    },
+    {
+      "name": "Pomme cosmique",
+      "colors": [
+        {
+          "hex": "#A6B85D",
+          "name": "Chartreuse"
+        },
+        {
+          "hex": "#6A5B9B",
+          "name": "Violet"
+        },
+        {
+          "hex": "#E9A0A9",
+          "name": "Rose"
+        }
+      ]
+    },
+    {
+      "name": "Océan pastel",
+      "colors": [
+        {
+          "hex": "#9DC9D3",
+          "name": "Bleu coquillage"
+        },
+        {
+          "hex": "#E4BDB2",
+          "name": "Rose corail"
+        },
+        {
+          "hex": "#F2E6D0",
+          "name": "Sable clair"
+        }
+      ]
+    }
   ],
   "obstacles": [
-    {"modes":["simple","quick","motifs","characters","strange"],"text":"N'utilise que trois couleurs, sans compter le papier."},
-    {"modes":["simple","quick","motifs","characters","strange"],"text":"Interdiction d'utiliser la gomme."},
-    {"modes":["simple","quick","motifs","characters","strange"],"text":"Utilise uniquement des formes géométriques."},
-    {"modes":["simple","quick","motifs","characters","strange"],"text":"Pas de contour noir ou foncé."},
-    {"modes":["simple","quick","motifs","characters","strange"],"text":"Dessine sans lever ton crayon pendant une partie du dessin."},
-    {"modes":["simple","quick","motifs","characters","strange"],"text":"Ajoute une texture réalisée avec des petits points."},
-    {"modes":["simple","quick","motifs","characters","strange"],"text":"Utilise un outil que tu n'utilises presque jamais."},
-    {"modes":["simple","quick","motifs","characters","strange"],"text":"Interprète le sujet avec des formes exagérément grandes ou petites."},
-    {"modes":["simple","quick","motifs","characters","strange"],"text":"Fais le dessin en une seule couche, sans retouches."},
-    {"modes":["simple","quick","motifs","characters","strange"],"text":"Place le sujet principal dans un coin de la composition."},
-    {"modes":["simple","quick"],"text":"Limite-toi à 10 minutes."},
-    {"modes":["quick"],"text":"Termine en 15 minutes maximum."},
-    {"modes":["quick"],"text":"Utilise seulement un pinceau ou un crayon et un seul outil complémentaire."},
-    {"modes":["motifs"],"text":"Le motif doit pouvoir se répéter sans bord visible."},
-    {"modes":["motifs"],"text":"Alterne seulement deux formes de base."},
-    {"modes":["motifs"],"text":"Fais évoluer le motif de gauche à droite."},
-    {"modes":["motifs"],"text":"Intègre une asymétrie dans une répétition régulière."},
-    {"modes":["characters"],"text":"Le personnage doit être reconnaissable uniquement par sa silhouette."},
-    {"modes":["characters"],"text":"Exagère une caractéristique physique ou un accessoire."},
-    {"modes":["characters"],"text":"Dessine le personnage dans une pose qui raconte quelque chose."},
-    {"modes":["characters"],"text":"Ajoute un accessoire sans lequel le personnage ne pourrait pas vivre."},
-    {"modes":["strange"],"text":"Fais en sorte qu'un détail impossible soit traité comme normal."},
-    {"modes":["strange"],"text":"Combine deux matières ou éléments qui ne devraient pas cohabiter."},
-    {"modes":["strange"],"text":"Déforme la perspective d'une manière volontaire."},
-    {"modes":["strange"],"text":"Le résultat doit évoquer une sensation sans la représenter directement."},
-    {"modes":["simple","quick","motifs","characters","strange"],"text":"Réalise le dessin exclusivement à la peinture acrylique."},
-    {"modes":["simple","quick","motifs","characters","strange"],"text":"Pas de dégradés : les couleurs doivent rester en aplats."},
-    {"modes":["simple","quick","motifs","characters","strange"],"text":"Ajoute un élément minuscule qui attire l'attention après coup."},
-    {"modes":["simple","quick","motifs","characters","strange"],"text":"Utilise le blanc du support comme une couleur à part entière."},
-    {"modes":["simple","quick","motifs","characters","strange"],"text":"Réalise la première version en miniature avant le dessin final."}
+    {
+      "modes": [
+        "simple"
+      ],
+      "text": "Sans utiliser de contour noir, fais comprendre les volumes uniquement par les couleurs."
+    },
+    {
+      "modes": [
+        "simple"
+      ],
+      "text": "Limite-toi à trois couleurs, papier compris."
+    },
+    {
+      "modes": [
+        "simple"
+      ],
+      "text": "N'utilise pas de gomme : garde les premières lignes visibles."
+    },
+    {
+      "modes": [
+        "simple"
+      ],
+      "text": "Ajoute une minuscule anomalie que l'on ne remarque qu'au deuxième regard."
+    },
+    {
+      "modes": [
+        "simple"
+      ],
+      "text": "Utilise uniquement des aplats, sans dégradé."
+    },
+    {
+      "modes": [
+        "simple"
+      ],
+      "text": "Réalise le dessin exclusivement à la peinture acrylique."
+    },
+    {
+      "modes": [
+        "simple"
+      ],
+      "text": "Fais tenir toute la composition dans un carré de 8 cm."
+    },
+    {
+      "modes": [
+        "simple"
+      ],
+      "text": "N'utilise que deux outils différents."
+    },
+    {
+      "modes": [
+        "quick"
+      ],
+      "text": "Termine en 10 minutes maximum."
+    },
+    {
+      "modes": [
+        "quick"
+      ],
+      "text": "Utilise seulement un outil et deux couleurs."
+    },
+    {
+      "modes": [
+        "quick"
+      ],
+      "text": "Ne fais aucun croquis préparatoire."
+    },
+    {
+      "modes": [
+        "quick"
+      ],
+      "text": "Réalise le sujet en moins de 20 traits."
+    },
+    {
+      "modes": [
+        "quick"
+      ],
+      "text": "Utilise le format d'une carte postale miniature."
+    },
+    {
+      "modes": [
+        "quick"
+      ],
+      "text": "Fais une version monochrome en 5 minutes, puis ajoute une seule couleur."
+    },
+    {
+      "modes": [
+        "motifs"
+      ],
+      "text": "Le motif doit pouvoir se répéter sans raccord visible sur les quatre bords."
+    },
+    {
+      "modes": [
+        "motifs"
+      ],
+      "text": "Alterne uniquement deux formes de base."
+    },
+    {
+      "modes": [
+        "motifs"
+      ],
+      "text": "Fais évoluer la taille des éléments progressivement, sans changer leur forme."
+    },
+    {
+      "modes": [
+        "motifs"
+      ],
+      "text": "Construis le motif sans aucune ligne droite."
+    },
+    {
+      "modes": [
+        "motifs"
+      ],
+      "text": "Utilise exactement trois types de formes et répète-les."
+    },
+    {
+      "modes": [
+        "motifs"
+      ],
+      "text": "Crée une symétrie imparfaite : un seul détail doit rompre le rythme."
+    },
+    {
+      "modes": [
+        "motifs"
+      ],
+      "text": "Le motif doit fonctionner dans les deux sens, tête-bêche."
+    },
+    {
+      "modes": [
+        "motifs"
+      ],
+      "text": "Utilise des points uniquement pour créer les zones d'ombre."
+    },
+    {
+      "modes": [
+        "characters"
+      ],
+      "text": "Le personnage doit être reconnaissable uniquement par sa silhouette."
+    },
+    {
+      "modes": [
+        "characters"
+      ],
+      "text": "Exagère une seule caractéristique physique ou un accessoire."
+    },
+    {
+      "modes": [
+        "characters"
+      ],
+      "text": "Raconte sa personnalité sans dessiner son visage."
+    },
+    {
+      "modes": [
+        "characters"
+      ],
+      "text": "Dessine-le dans une pose qui suggère un mouvement précis."
+    },
+    {
+      "modes": [
+        "characters"
+      ],
+      "text": "Son costume doit intégrer trois formes géométriques récurrentes."
+    },
+    {
+      "modes": [
+        "characters"
+      ],
+      "text": "Il doit tenir un objet qui révèle son métier ou son secret."
+    },
+    {
+      "modes": [
+        "characters"
+      ],
+      "text": "Dessine-le de dos, mais rends son identité compréhensible."
+    },
+    {
+      "modes": [
+        "strange"
+      ],
+      "text": "Intègre un détail impossible, mais traite-le comme quelque chose de normal."
+    },
+    {
+      "modes": [
+        "strange"
+      ],
+      "text": "Mélange deux matières qui ne devraient pas cohabiter."
+    },
+    {
+      "modes": [
+        "strange"
+      ],
+      "text": "Fais en sorte que l'ombre contredise la forme de l'objet."
+    },
+    {
+      "modes": [
+        "strange"
+      ],
+      "text": "La perspective doit être volontairement impossible."
+    },
+    {
+      "modes": [
+        "strange"
+      ],
+      "text": "Ajoute un élément minuscule qui semble contrôler toute la scène."
+    },
+    {
+      "modes": [
+        "strange"
+      ],
+      "text": "Ne représente pas directement l'émotion : suggère-la par l'espace."
+    },
+    {
+      "modes": [
+        "strange"
+      ],
+      "text": "Inverse l'échelle entre deux éléments sans explication."
+    }
   ]
 }
