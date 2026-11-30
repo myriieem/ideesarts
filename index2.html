@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Générateur d’idée artistique</title>
+<style>
+  :root {
+    --texte: #1d2a44; --discret: #6b7896; --bord: rgba(255,255,255,.9);
+    --iris: linear-gradient(120deg, #9fc8ff, #b9b3ff, #d9b8ff);
+    --violet: #6d3fd1; --surligneur: rgba(196,160,255,.55);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; color: var(--texte); line-height: 1.5;
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    background:
+      radial-gradient(620px 420px at 12% 8%, #d6e6ff 0, transparent 70%),
+      radial-gradient(520px 420px at 92% 28%, #e6d9ff 0, transparent 70%),
+      radial-gradient(560px 420px at 30% 95%, #dcecff 0, transparent 70%), #fff;
+    background-attachment: fixed;
+  }
+  main { max-width: 900px; margin: 0 auto; padding: 56px 20px 90px; }
+  h1 { font-size: clamp(2rem, 6vw, 3.2rem); font-weight: 300; letter-spacing: -0.02em; margin: 0 0 36px; }
+  h2 { font-size: 1rem; font-weight: 700; margin: 0; }
+
+  .halo { position: relative; display: inline-block; isolation: isolate; }
+  .halo::before {
+    content: ""; position: absolute; inset: -12px; border-radius: 999px; z-index: -1;
+    background: var(--iris); filter: blur(24px); opacity: .5;
+    animation: respire 3.4s ease-in-out infinite;
+  }
+  @keyframes respire { 0%, 100% { transform: scale(.95); opacity: .38; } 50% { transform: scale(1.08); opacity: .8; } }
+  #generer {
+    font: inherit; font-size: 1.05rem; color: var(--texte); text-transform: uppercase; letter-spacing: .14em;
+    padding: 16px 52px; border: 0; border-radius: 999px; background: var(--iris); cursor: pointer;
+  }
+
+  .reglages { margin-top: 32px; display: flex; flex-direction: column; gap: 16px; }
+  .modes { display: flex; flex-wrap: wrap; gap: 8px; }
+  .modes button {
+    font: inherit; font-size: .95rem; color: var(--discret); cursor: pointer;
+    padding: 8px 18px; border-radius: 999px; border: 1px solid rgba(159,170,255,.45); background: rgba(255,255,255,.55);
+  }
+  .modes button[aria-pressed="true"] { background: var(--iris); color: var(--texte); border-color: transparent; }
+  .interrupteur { display: inline-flex; align-items: center; gap: 10px; cursor: pointer; }
+  .interrupteur input { width: 20px; height: 20px; accent-color: var(--violet); }
+
+  .cartes { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 18px; margin-top: 36px; }
+  .carte {
+    border: 1px solid var(--bord); border-radius: 24px; padding: 18px 20px 24px;
+    background: rgba(255,255,255,.5); -webkit-backdrop-filter: blur(16px); backdrop-filter: blur(16px);
+    box-shadow: 0 10px 40px rgba(130,140,220,.14);
+  }
+  .carte[hidden] { display: none; }
+  .carte:has(.verrou[aria-pressed="true"]) { background: rgba(232,236,255,.7); }
+  .carte header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; }
+  .outils { display: flex; gap: 4px; }
+  .outils button { width: 36px; height: 36px; border: 0; border-radius: 50%; background: transparent; color: var(--discret); cursor: pointer; display: grid; place-items: center; font: inherit; font-size: 1.2rem; }
+  .outils button:hover:not(:disabled) { background: rgba(255,255,255,.8); color: var(--texte); }
+  .outils button:disabled { opacity: .35; cursor: default; }
+  .verrou[aria-pressed="true"] { color: var(--texte); }
+  .verrou svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+  .verrou[aria-pressed="false"] .ferme, .verrou[aria-pressed="true"] .ouvert { display: none; }
+  .valeur { font-size: 1.5rem; font-weight: 300; min-height: 2.4em; transition: opacity .2s, filter .2s; }
+  .valeur.roule { opacity: .55; filter: blur(1px); }
+  .nuancier { display: flex; height: 52px; border-radius: 14px; overflow: hidden; margin-bottom: 10px; }
+  .nuancier span { flex: 1; }
+  .valeur p { margin: 0; font-size: 1rem; color: var(--discret); }
+  .valeur mark { color: var(--violet); font-weight: 500; background: linear-gradient(transparent 52%, var(--surligneur) 52%); padding: 0 .15em; }
+
+  .boite { margin-top: 64px; }
+  .vide { color: var(--discret); }
+  textarea { width: 100%; min-height: 84px; font: inherit; color: var(--texte); padding: 12px 16px; border: 1px solid var(--bord); border-radius: 18px; resize: vertical; background: rgba(255,255,255,.6); }
+  #ajouter { font: inherit; margin-top: 10px; padding: 10px 26px; border: 0; border-radius: 999px; background: rgba(255,255,255,.8); color: var(--texte); cursor: pointer; }
+  #liste { list-style: none; padding: 0; margin: 20px 0 0; }
+  #liste li { display: flex; justify-content: space-between; gap: 12px; align-items: flex-start; padding: 12px 0; border-top: 1px solid rgba(159,170,255,.3); }
+  #liste button { font: inherit; font-size: .9rem; border: 0; background: none; color: var(--discret); cursor: pointer; }
+  :focus-visible { outline: 3px solid #7f8cff; outline-offset: 2px; }
+  @media (prefers-reduced-motion: reduce) { .halo::before { animation: none; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>Générateur d’idée artistique</h1>
+  <div class="halo"><button id="generer">générer</button></div>
+
+  <section class="reglages" aria-label="Réglages">
+    <div class="modes" id="modes" role="group" aria-label="Choisir un mode"></div>
+    <label class="interrupteur"><input type="checkbox" id="obstacle-on"> ajouter un obstacle</label>
+  </section>
+
+  <section class="cartes" id="cartes" aria-label="Résultat du tirage"></section>
+
+  <section class="boite">
+    <h2>Boîte à idées</h2>
+    <label for="idee" class="vide">Note une idée pour plus tard</label>
+    <textarea id="idee"></textarea>
+    <button id="ajouter">ajouter</button>
+    <ul id="liste"></ul>
+  </section>
+</main>
+
+<script src="donnees.js"></script>
+<script>
+  const CADENAS = '<svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2"/><path class="ferme" d="M8 11V8a4 4 0 0 1 8 0v3"/><path class="ouvert" d="M8 11V8a4 4 0 0 1 7.5-2"/></svg>';
+  const CARTES = [['theme', 'Thème'], ['ambiance', 'Ambiance'], ['palette', 'Palette'], ['obstacle', 'Obstacle']];
+  const etat = {}, verrous = {}, minuteurs = {};
+  const reduit = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let mode = 'Tous';
+
+  const zoneCartes = document.getElementById('cartes');
+  CARTES.forEach(function (c) {
+    zoneCartes.insertAdjacentHTML('beforeend',
+      '<article class="carte" data-cle="' + c[0] + '"' + (c[0] === 'obstacle' ? ' hidden' : '') + '>' +
+      '<header><h2>' + c[1] + '</h2><div class="outils">' +
+      '<button class="relancer" aria-label="Relancer : ' + c[1] + '">↻</button>' +
+      '<button class="verrou" aria-pressed="false" aria-label="Verrouiller : ' + c[1] + '">' + CADENAS + '</button>' +
+      '</div></header><div class="valeur" aria-live="polite">—</div></article>');
+  });
+
+  function liste(cle) {
+    if (cle === 'theme') {
+      return mode === 'Tous' ? Array.from(new Set(THEMES.concat(...Object.values(MODES)))) : MODES[mode];
+    }
+    return { ambiance: AMBIANCES, palette: PALETTES, obstacle: OBSTACLES }[cle];
+  }
+
+  function afficher(cle, valeur, roule) {
+    const zone = document.querySelector('[data-cle="' + cle + '"] .valeur');
+    zone.classList.toggle('roule', !!roule);
+    zone.innerHTML = '';
+    if (cle === 'palette') {
+      const nuancier = document.createElement('div');
+      nuancier.className = 'nuancier';
+      valeur.couleurs.forEach(function (c) {
+        const s = document.createElement('span');
+        s.style.background = c; s.title = c;
+        nuancier.appendChild(s);
+      });
+      const nom = document.createElement('p');
+      nom.textContent = valeur.nom;
+      zone.append(nuancier, nom);
+    } else if (cle === 'obstacle') {
+      const m = document.createElement('mark');
+      m.textContent = valeur;
+      zone.appendChild(m);
+    } else {
+      zone.textContent = valeur;
+    }
+  }
+
+  function hasard(l) { return l[Math.floor(Math.random() * l.length)]; }
+
+  function tirer(cle, delai) {
+    const l = liste(cle);
+    let choix;
+    do { choix = hasard(l); } while (l.length > 1 && choix === etat[cle]);
+    etat[cle] = choix;
+    clearInterval(minuteurs[cle]);
+    if (reduit) { afficher(cle, choix); return; }
+    setTimeout(function () {
+      const debut = Date.now();
+      minuteurs[cle] = setInterval(function () {
+        if (Date.now() - debut > 800) { clearInterval(minuteurs[cle]); afficher(cle, choix); return; }
+        afficher(cle, hasard(l), true);
+      }, 70);
+    }, delai || 0);
+  }
+
+  document.getElementById('generer').addEventListener('click', function () {
+    let rang = 0;
+    CARTES.forEach(function (c) {
+      const cle = c[0];
+      if (cle === 'obstacle' && !document.getElementById('obstacle-on').checked) return;
+      if (!verrous[cle]) tirer(cle, 250 * rang++);
+    });
+  });
+
+  document.querySelectorAll('.carte').forEach(function (carte) {
+    const cle = carte.dataset.cle;
+    const relancer = carte.querySelector('.relancer');
+    const verrou = carte.querySelector('.verrou');
+    relancer.addEventListener('click', function () { if (!verrous[cle]) tirer(cle, 0); });
+    verrou.addEventListener('click', function () {
+      verrous[cle] = !verrous[cle];
+      verrou.setAttribute('aria-pressed', verrous[cle]);
+      relancer.disabled = verrous[cle];
+    });
+  });
+
+  document.getElementById('obstacle-on').addEventListener('change', function (e) {
+    document.querySelector('[data-cle="obstacle"]').hidden = !e.target.checked;
+    if (e.target.checked && !etat.obstacle) tirer('obstacle', 0);
+  });
+
+  const zoneModes = document.getElementById('modes');
+  ['Tous'].concat(Object.keys(MODES)).forEach(function (nom) {
+    const b = document.createElement('button');
+    b.textContent = nom;
+    b.setAttribute('aria-pressed', nom === mode);
+    b.addEventListener('click', function () {
+      mode = nom;
+      zoneModes.querySelectorAll('button').forEach(function (x) { x.setAttribute('aria-pressed', x === b); });
+    });
+    zoneModes.appendChild(b);
+  });
+
+  /* Boîte à idées */
+  const ul = document.getElementById('liste');
+  const champ = document.getElementById('idee');
+  let idees = [];
+  try { idees = JSON.parse(localStorage.getItem('idees') || '[]'); } catch (e) {}
+  function sauver() { try { localStorage.setItem('idees', JSON.stringify(idees)); } catch (e) {} }
+  function dessinerIdees() {
+    ul.innerHTML = '';
+    if (!idees.length) {
+      const v = document.createElement('li');
+      v.className = 'vide'; v.textContent = 'Aucune idée pour l’instant.';
+      ul.appendChild(v); return;
+    }
+    idees.forEach(function (texte, i) {
+      const li = document.createElement('li');
+      const s = document.createElement('span'); s.textContent = texte;
+      const b = document.createElement('button'); b.textContent = 'supprimer';
+      b.addEventListener('click', function () { idees.splice(i, 1); sauver(); dessinerIdees(); });
+      li.append(s, b); ul.appendChild(li);
+    });
+  }
+  document.getElementById('ajouter').addEventListener('click', function () {
+    const t = champ.value.trim();
+    if (!t) return;
+    idees.unshift(t); champ.value = ''; sauver(); dessinerIdees();
+  });
+  dessinerIdees();
+</script>
+</body>
+</html>
